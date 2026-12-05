@@ -6,6 +6,7 @@ services:
     pull_policy: build
     image: jiangshan-map:latest
     container_name: jiangshan-map
+    network_mode: bridge
     ports:
       - "8008:80"
     restart: unless-stopped
